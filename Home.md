@@ -17,3 +17,58 @@ In deze week hebben we veel zelfstudie gedaan dus ik heb vooral veel gecodeerd i
 In deze week hebben we peer feedback gekregen en een code review gedaan. Ik ben zeker wat opgeschoten met de peerfeedback. Ik heb feedback gekregen van Vera; De gamemodes waren verwarrend, dus die moet ik nog verbeteren met uitleg over hoe de game mode werkt, en überhaupt dat het gamemodes zijn. Ik heb op basis van deze feedback een tooltip toegevoegd bij de gamemodes met een korte uitleg over wat de game mode inhoud, en van Kaylee kreeg ik feedback over het klassement, want soms staan de gebruikers er niet tussen en dan was haar idee om een rij toe te voegen met +99, dit vond ik een top idee en heb ik toen meteen toegepast. Verder kreeg ik feedback op mn code van Juriën en Reuben, maar ze hadden er niet veel op aan te merken, alleen dat ik misschien nog iets meer comments kan toevogen. Verder hebben ik mijn site gedeployed via vercel wat na wat moeite is gelukt. Iets klopte niet met mn Header component dus ik heb deze hernoemd naar Navbar en zo overal aangepast en toen werkte hij gelukkig wel.
 
 ## week 6
+
+# Onderzoek Chess Dashboard
+
+## Onderzoeksvraag
+**Onderzoeksvraag:**  
+Hoe kan een Chess Dashboard ontworpen worden om spelers effectief inzicht te geven in hun prestaties en statistieken, en welke ontwerpkeuzes dragen het meest bij aan gebruiksvriendelijkheid en begrijpelijkheid?
+
+---
+
+## Methode (Research through Design)
+
+1. **Ontwerp & Iteratie**  
+   - Eerst is er een prototype van het dashboard gemaakt in Figma, met verschillende secties: gamemodes, maandelijkse statistieken, klassementen en vergelijkingstool.  
+   - Het prototype is vertaald naar een werkend webdashboard met Svelte en D3 voor grafieken.  
+   - Tijdens het bouwen zijn er meerdere iteraties gedaan:  
+     - Toevoegen van tooltips bij gamemodes  
+     - Verbeteren van de layout van klassementen  
+     - Vooraf ingestelde voorbeeldgebruikers toegevoegd voor bezoekers zonder account  
+
+2. **Observatie & Feedback**  
+   - Peer feedback van klasgenoten (gebruikers) werd verzameld over begrijpelijkheid en gebruiksvriendelijkheid.  
+   - Feedback werd toegepast in een nieuwe ontwerpversie (bijv. +99-rij in het klassement, tooltip uitleg gamemodes).  
+   - Het effect van elke ontwerpkeuze werd geëvalueerd door te observeren hoe snel en correct peers de statistieken konden interpreteren.  
+
+3. **Reflectie**  
+   - Analyse van welke elementen goed werkten en welke verbetering nodig hadden.  
+   - Bijvoorbeeld: tooltips hielpen onervaren gebruikers, maar gamemodes bleven soms verwarrend.  
+   - Visuele aantrekkelijkheid werd meegenomen als belangrijk ontwerpcriterium.  
+
+---
+
+## Resultaat
+
+| Ontwerpelement | Feedback van peers | Gevolg voor iteratie |
+|----------------|-----------------|-------------------|
+| Gamemodes | Soms onduidelijk | Toevoegen van tooltips met korte uitleg |
+| Klassement | Soms gebruikers ontbreken | +99-rij toegevoegd om overzicht te behouden |
+| Inlogscherm | Bezoekers zonder account zagen niets | Vooraf ingestelde voorbeeldgebruikers toegevoegd |
+| Grafieken | Visueel aantrekkelijk en informatief | Layout en kleuren behouden, kleine verbeteringen in labels |
+
+**Observaties:**  
+- Iteratieve verbeteringen leidden tot een dashboard dat gebruiksvriendelijker werd.  
+- Peer feedback was cruciaal om ontwerpbeslissingen te onderbouwen.  
+- Visuele en interactieve elementen hielpen zowel ervaren als onervaren spelers om sneller statistieken te begrijpen.
+
+---
+
+## Conclusie
+
+Het Research through Design-proces heeft geleid tot een Chess Dashboard dat effectief inzicht geeft in spelprestaties. Iteratieve feedback van gebruikers zorgde ervoor dat belangrijke ontwerpkeuzes, zoals tooltips en voorbeeldgebruikers, de gebruiksvriendelijkheid sterk verbeterden.  
+
+**Verbeterpunten voor de toekomst:**  
+- Meer uitleg en interactieve tutorials voor onervaren gebruikers  
+- Eventueel personaliseerbare dashboards voor verschillende gamemodes
+
