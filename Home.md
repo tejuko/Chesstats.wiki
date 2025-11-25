@@ -153,5 +153,45 @@ De maandstatistieken zijn gebouwd met D3 om interactieve en duidelijke visualisa
 D3 maakt het mogelijk om data dynamisch, visueel sterk en schaalbaar weer te geven.
 
 ---
+# 🧠 Design Rationale — Technische Keuze: Vergelijkingstool
+
+## Keuze: Implementatie van een vergelijkingstool voor spelers
+
+### 🔍 Probleem / Context
+Het dashboard toont individuele statistieken per speler, maar gebruikers wilden ook de mogelijkheid om **direct twee spelers met elkaar te vergelijken**.  
+Zonder een speciale vergelijkingstool moest men alle data handmatig bekijken, wat omslachtig en foutgevoelig is.
+
+### 🎯 Doel van de keuze
+- Vergelijkingen tussen spelers direct inzichtelijk maken  
+- Snel en overzichtelijk verschillende statistieken naast elkaar tonen  
+- Gebruikers een interactieve ervaring bieden  
+- Ondersteunen van zowel ervaren als onervaren spelers  
+
+### 💡 Gemaakte keuze
+Ik heb besloten een **interactieve vergelijkingstool** te maken die:
+- Twee spelers selecteert via een dropdown of invoerveld  
+- Belangrijke statistieken naast elkaar toont (rating, winstpercentage, gamemodes)  
+- Visuele indicatoren gebruikt om verschillen duidelijk te maken (kleur, iconen)  
+- Realtime data ophaalt via de chess.com API en direct bijwerkt
+
+### 🛠️ Hoe dit is toegepast in het project
+- Een aparte Svelte-component `Comparison.svelte` is aangemaakt  
+- API-data van beide spelers wordt opgehaald en gecombineerd in een vergelijkingsobject  
+- Voor elke statistic is een visuele weergave gemaakt, zoals kleine bar charts en percentage-verschillen  
+- Tooltips geven extra uitleg over specifieke waarden of gamemodes  
+- Layout is responsive, zodat het op desktop en mobiel overzichtelijk blijft  
+
+### ✅ Resultaat van deze keuze
+- Gebruikers kunnen eenvoudig twee spelers naast elkaar vergelijken  
+- Statistieken zijn direct visueel inzichtelijk en interactief  
+- De tool verhoogt de gebruiksvriendelijkheid van het dashboard aanzienlijk  
+- Peer feedback gaf aan dat dit één van de meest nuttige features is  
+
+### 📌 Conclusie
+De vergelijkingstool is een cruciale feature geworden omdat het:
+- Complexe data overzichtelijk maakt  
+- Snel inzicht geeft in prestaties van verschillende spelers  
+- Interactie en visuele feedback toevoegt aan het dashboard  
+- Het dashboard een echt nuttig hulpmiddel maakt voor zowel beginnende als ervaren spelers
 
 
