@@ -72,3 +72,90 @@ Het Research through Design-proces heeft geleid tot een Chess Dashboard dat effe
 - Meer uitleg en interactieve tutorials voor onervaren gebruikers  
 - Eventueel personaliseerbare dashboards voor verschillende gamemodes
 
+# 📸 Screenshots & Visuals
+
+Deze pagina bevat de belangrijkste visuals van het Chess Dashboard, inclusief Figma-ontwerpen, interface-elementen en onderdelen die tijdens het Research through Design-proces zijn ontwikkeld.
+
+---
+
+## 🎨 Figma Prototype
+
+Een eerste ontwerp van het Chess Dashboard, gemaakt in Figma. Dit prototype vormde de basis voor de layout, kleuren en structuur van de webapplicatie.
+
+| ![](LINK_NAAR_AFBEELDING_1) | ![](LINK_NAAR_AFBEELDING_2) |
+|---|---|
+| Voorbeeldstructuur dashboard | Grafisch overzicht van statistieken |
+
+---
+
+## 🧩 Gamemode Tooltips
+
+Om gamemodes begrijpelijker te maken voor gebruikers, zijn tooltips toegevoegd met een korte uitleg per mode.
+
+### Screenshot
+![](LINK_NAAR_TOOLTIP_SCREENSHOT)
+
+**Waarom dit belangrijk is:**  
+Tooltips ondersteunen vooral nieuwe spelers bij het interpreteren van de verschillende schaakmodi.
+
+---
+
+## 🏆 Klassement met +99-rij
+
+In het klassement ontbraken spelers soms omdat ze niet in de top stonden. Daarom is een +99-rij toegevoegd die laat zien dat er meer spelers bestaan dan weergegeven.
+
+### Screenshot
+![](LINK_NAAR_KLASSEMENT_SCREENSHOT)
+
+**Effect:**  
+De +99-rij maakt het klassement duidelijker en voorkomt verwarring bij gebruikers.
+
+---
+
+## 👤 Voorbeeldgebruikers
+
+Voor bezoekers die geen eigen chess.com-account invullen, zijn drie voorbeeldgebruikers toegevoegd.  
+Hiermee krijgt iedereen direct een indruk van hoe het dashboard werkt.
+
+### Screenshot
+![](LINK_NAAR_VOORBEELDGEBRUIKERS_SCREENSHOT)
+
+**Voordeel:**  
+Verhoogt toegankelijkheid en laat meteen de mogelijkheden van het dashboard zien.
+
+---
+
+## 🔍 Vergelijkingstool
+
+De vergelijkingstool maakt het mogelijk om twee spelers naast elkaar te analyseren.
+
+### Screenshot
+![](LINK_NAAR_VERGELIJKINGSTOOL_SCREENSHOT)
+
+**Wat dit biedt:**  
+Een overzichtelijke vergelijking van rating, winstpercentage, gamemode-prestaties en meer.
+
+---
+
+## 📊 Maandelijkse Statistieken (D3 Grafieken)
+
+De maandstatistieken zijn gebouwd met D3 om interactieve en duidelijke visualisaties te maken van spelerprestaties door het jaar heen.
+
+### Screenshot
+![](LINK_NAAR_D3_SCREENSHOT)
+
+**Waarom D3:**  
+D3 maakt het mogelijk om data dynamisch, visueel sterk en schaalbaar weer te geven.
+
+---
+
+## 📁 Tip voor toevoegen van afbeeldingen in de Wiki
+
+Upload je afbeelding via  
+**Repo → Issues → Comment met afbeelding → Copy image link**  
+en plak de link in de bovenstaande placeholders.
+
+---
+
+
+
