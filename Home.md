@@ -1,76 +1,112 @@
-# Wiki Tess Kollof
-## week 1
-Ik heb in deze week oefeningen uit week 0 gemaakt, ik ben nog niet zo goed in coderen maar ik vind het wel leuk... tot nu toe. Dus dit waren wel goeie oefeningen om mee te beginnen maar ik vind het wel moeilijk. Ik moet zelf nog wel wat bij spijkeren. Verder heb ik onderzoek gedaan naar API's om inspiratie op te doen.
+# 📝 Wiki Tess Kollof
 
-## week 2
-Ik heb in deze week mijn API gekozen. Ik heb voor de chess.com API gekozen omdat ik in mijn vrije tijd wel eens schaak en mijn vader een enorme schaak fanaat is. Ik wou daarom een dashboard maken voor chess.com waarin spelers hun scores met elkaar konden vergelijken. Ik had via Figma ook alvast een design gemaakt die ik van plan ben om na te maken met code. Ook hebben we deze week svelte geïnstalleerd waar ik nog nooit eerder van heb gehoord dus dit was wel even wennen want ik ben gewend om gewoon lekker vanilla in een aparte html, css en js file te werken maar nu is alles in een. Wel enorm handig maar wel even wennen. 
+## 📅 Week 1
+Ik heb in deze week oefeningen uit week 0 gemaakt, ik ben nog niet zo goed in coderen maar ik vind het wel leuk... tot nu toe.  
+Dus dit waren wel goeie oefeningen om mee te beginnen maar ik vind het wel moeilijk. Ik moet zelf nog wel wat bijspijkeren. Verder heb ik onderzoek gedaan naar API's om inspiratie op te doen.
+
+---
+
+## 📅 Week 2
+Ik heb in deze week mijn API gekozen. Ik heb voor de chess.com API gekozen omdat ik in mijn vrije tijd wel eens schaak en mijn vader een enorme schaak fanaat is.  
+Ik wou daarom een dashboard maken voor chess.com waarin spelers hun scores met elkaar konden vergelijken.  
+
+Ik had via **Figma** ook alvast een design gemaakt die ik van plan ben om na te maken met code.  
+Ook hebben we deze week **Svelte** geïnstalleerd waar ik nog nooit eerder van had gehoord, dus dit was even wennen.  
+
 | ![](https://github.com/user-attachments/assets/6e3b0aac-d157-4640-b578-dfabac4ccacb) | ![](https://github.com/user-attachments/assets/75b36a3a-a6c0-499e-a4ff-28e090597242) |
 |---|---|
+| Figma schets | Grafische layout dashboard |
 
-## week 3
-Tijdens deze week hebben we veel uitleg over d3 gekregen en wat alle mogelijkheden hiervan zijn.
+---
 
-## week 4
-In deze week hebben we veel zelfstudie gedaan dus ik heb vooral veel gecodeerd in de les om mijn site te verbeteren. Ook heb ik aandacht besteed aan de layout van mijn site en welke statistieken ik wil weergeven. Dit zijn de gamemodes, statistieken van het jaar per maand, een klassement per gamemode en een vergelijkingstool om je scores met bijvoorbeeld je beste vriend te vergelijken. Ook heb ik na tips bij het inlogscherm de 3 beste schakers toegevoegd zodat iemand zonder account of geen scores kan kijken hoe het dashboard eruit ziet van iemand die vrijwel elke dag schaakt.
+## 📅 Week 3
+Tijdens deze week hebben we veel uitleg over **D3.js** gekregen en wat alle mogelijkheden hiervan zijn.
 
-## week 5
-In deze week hebben we peer feedback gekregen en een code review gedaan. Ik ben zeker wat opgeschoten met de peerfeedback. Ik heb feedback gekregen van Vera; De gamemodes waren verwarrend, dus die moet ik nog verbeteren met uitleg over hoe de game mode werkt, en überhaupt dat het gamemodes zijn. Ik heb op basis van deze feedback een tooltip toegevoegd bij de gamemodes met een korte uitleg over wat de game mode inhoud, en van Kaylee kreeg ik feedback over het klassement, want soms staan de gebruikers er niet tussen en dan was haar idee om een rij toe te voegen met +99, dit vond ik een top idee en heb ik toen meteen toegepast. Verder kreeg ik feedback op mn code van Juriën en Reuben, maar ze hadden er niet veel op aan te merken, alleen dat ik misschien nog iets meer comments kan toevogen. Verder hebben ik mijn site gedeployed via vercel wat na wat moeite is gelukt. Iets klopte niet met mn Header component dus ik heb deze hernoemd naar Navbar en zo overal aangepast en toen werkte hij gelukkig wel.
+---
 
-## week 6
+## 📅 Week 4
+In deze week heb ik veel zelfstudie gedaan en vooral veel gecodeerd in de les om mijn site te verbeteren.  
+Aandachtspunten waren:  
+- 🕹️ Gamemodes  
+- 📈 Statistieken per maand  
+- 🏆 Klassement per gamemode  
+- 🔍 Vergelijkingstool  
 
-# Onderzoek Chess Dashboard
+Na tips bij het inlogscherm heb ik de **3 beste schakers** toegevoegd zodat iemand zonder account kan zien hoe het dashboard eruit ziet.
 
-## Onderzoeksvraag
+---
+
+## 📅 Week 5
+In deze week hebben we peer feedback gekregen en een code review gedaan.  
+
+**Feedback & acties:**  
+- Vera: gamemodes waren verwarrend → tooltip toegevoegd  
+- Kaylee: klassement mist soms gebruikers → +99-rij toegevoegd  
+- Juriën & Reuben: weinig opmerking, alleen meer comments → toegepast  
+- Deployment via Vercel → Header component hernoemd naar **Navbar**  
+
+---
+
+## 📅 Week 6
+
+---
+
+# 🔍 Onderzoek Chess Dashboard
+
+## ❓ Onderzoeksvraag
 **Onderzoeksvraag:**  
 Hoe kan een Chess Dashboard ontworpen worden om spelers effectief inzicht te geven in hun prestaties en statistieken, en welke ontwerpkeuzes dragen het meest bij aan gebruiksvriendelijkheid en begrijpelijkheid?
 
 ---
 
-## Methode (Research through Design)
+## ⚙️ Methode (Research through Design)
 
-1. **Ontwerp & Iteratie**  
-   - Eerst is er een prototype van het dashboard gemaakt in Figma, met verschillende secties: gamemodes, maandelijkse statistieken, klassementen en vergelijkingstool.  
-   - Het prototype is vertaald naar een werkend webdashboard met Svelte en D3 voor grafieken.  
-   - Tijdens het bouwen zijn er meerdere iteraties gedaan:  
-     - Toevoegen van tooltips bij gamemodes  
-     - Verbeteren van de layout van klassementen  
-     - Vooraf ingestelde voorbeeldgebruikers toegevoegd voor bezoekers zonder account  
+1. **🖌️ Ontwerp & Iteratie**  
+   - Prototype gemaakt in Figma met gamemodes, maandstatistieken, klassementen en vergelijkingstool  
+   - Omgezet naar een werkend dashboard met Svelte + D3  
+   - Iteraties:
+     - 🛠️ Toevoegen van tooltips bij gamemodes  
+     - 🏆 Verbeteren van de layout van klassementen  
+     - 👤 Vooraf ingestelde voorbeeldgebruikers toegevoegd  
 
-2. **Observatie & Feedback**  
-   - Peer feedback van klasgenoten (gebruikers) werd verzameld over begrijpelijkheid en gebruiksvriendelijkheid.  
-   - Feedback werd toegepast in een nieuwe ontwerpversie (bijv. +99-rij in het klassement, tooltip uitleg gamemodes).  
-   - Het effect van elke ontwerpkeuze werd geëvalueerd door te observeren hoe snel en correct peers de statistieken konden interpreteren.  
+2. **👀 Observatie & Feedback**  
+   - Peer feedback verzameld over begrijpelijkheid en gebruiksvriendelijkheid  
+   - Feedback toegepast (bijv. +99-rij, tooltips)  
+   - Evaluatie door te observeren hoe snel en correct peers de statistieken konden interpreteren  
 
-3. **Reflectie**  
-   - Analyse van welke elementen goed werkten en welke verbetering nodig hadden.  
-   - Bijvoorbeeld: tooltips hielpen onervaren gebruikers, maar gamemodes bleven soms verwarrend.  
-   - Visuele aantrekkelijkheid werd meegenomen als belangrijk ontwerpcriterium.  
+3. **💭 Reflectie**  
+   - Analyse van wat goed werkte en wat verbeterd kon worden  
+   - Tooltips hielpen onervaren gebruikers  
+   - Visuele aantrekkelijkheid was belangrijk  
 
 ---
 
-## Resultaat
+## 📊 Resultaat
 
-| Ontwerpelement | Feedback van peers | Gevolg voor iteratie |
-|----------------|-----------------|-------------------|
-| Gamemodes | Soms onduidelijk | Toevoegen van tooltips met korte uitleg |
-| Klassement | Soms ontbraken de gebruikers | +99-rij toegevoegd om overzicht te behouden |
-| Inlogscherm | Bezoekers zonder account konden niet inloggen | Vooraf ingestelde voorbeeldgebruikers toegevoegd |
-| Grafieken | Visueel aantrekkelijk en informatief | Layout en kleuren behouden, kleine verbeteringen in labels |
+| Ontwerpelement | Feedback | Iteratie |
+|----------------|----------|---------|
+| 🕹️ Gamemodes | Soms onduidelijk | Toevoegen van tooltips met korte uitleg |
+| 🏆 Klassement | Soms ontbraken de gebruikers | +99-rij toegevoegd |
+| 👤 Inlogscherm | Bezoekers zonder account konden niet inloggen | Vooraf ingestelde voorbeeldgebruikers toegevoegd |
+| 📈 Grafieken | Visueel aantrekkelijk en informatief | Layout en kleuren behouden, kleine verbeteringen in labels |
 
 **Observaties:**  
-- Iteratieve verbeteringen leidden tot een dashboard dat gebruiksvriendelijker werd.  
-- Peer feedback was cruciaal om ontwerpbeslissingen te onderbouwen.  
-- Visuele en interactieve elementen hielpen zowel ervaren als onervaren spelers om sneller statistieken te begrijpen.
+- Iteratieve verbeteringen maakten het dashboard gebruiksvriendelijker  
+- Peer feedback was cruciaal  
+- Visuele en interactieve elementen hielpen zowel ervaren als onervaren spelers  
 
 ---
 
-## Conclusie
+## ✅ Conclusie
 
-Het Research through Design-proces heeft geleid tot een Chess Dashboard dat effectief inzicht geeft in spelprestaties. Iteratieve feedback van gebruikers zorgde ervoor dat belangrijke ontwerpkeuzes, zoals tooltips en voorbeeldgebruikers, de gebruiksvriendelijkheid sterk verbeterden.  
+Het Research through Design-proces heeft geleid tot een Chess Dashboard dat effectief inzicht geeft in spelprestaties.  
+Iteratieve feedback van gebruikers verbeterde de gebruiksvriendelijkheid sterk.  
 
 **Verbeterpunten voor de toekomst:**  
-- Meer uitleg en interactieve tutorials voor onervaren gebruikers  
-- Eventueel personaliseerbare dashboards voor verschillende gamemodes
+- 💡 Meer uitleg en interactieve tutorials voor onervaren gebruikers  
+- 🎛️ Eventueel personaliseerbare dashboards voor verschillende gamemodes  
+
+---
 
 # 📸 Screenshots & Visuals
 
