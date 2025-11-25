@@ -53,8 +53,8 @@ Hoe kan een Chess Dashboard ontworpen worden om spelers effectief inzicht te gev
 | Ontwerpelement | Feedback van peers | Gevolg voor iteratie |
 |----------------|-----------------|-------------------|
 | Gamemodes | Soms onduidelijk | Toevoegen van tooltips met korte uitleg |
-| Klassement | Soms gebruikers ontbreken | +99-rij toegevoegd om overzicht te behouden |
-| Inlogscherm | Bezoekers zonder account zagen niets | Vooraf ingestelde voorbeeldgebruikers toegevoegd |
+| Klassement | Soms ontbraken de gebruikers | +99-rij toegevoegd om overzicht te behouden |
+| Inlogscherm | Bezoekers zonder account konden niet inloggen | Vooraf ingestelde voorbeeldgebruikers toegevoegd |
 | Grafieken | Visueel aantrekkelijk en informatief | Layout en kleuren behouden, kleine verbeteringen in labels |
 
 **Observaties:**  
@@ -82,7 +82,7 @@ Deze pagina bevat de belangrijkste visuals van het Chess Dashboard, inclusief Fi
 
 Een eerste ontwerp van het Chess Dashboard, gemaakt in Figma. Dit prototype vormde de basis voor de layout, kleuren en structuur van de webapplicatie.
 
-| ![](LINK_NAAR_AFBEELDING_1) | ![](LINK_NAAR_AFBEELDING_2) |
+| ![](https://github.com/user-attachments/assets/6e3b0aac-d157-4640-b578-dfabac4ccacb) | ![](https://github.com/user-attachments/assets/75b36a3a-a6c0-499e-a4ff-28e090597242) |
 |---|---|
 | Voorbeeldstructuur dashboard | Grafisch overzicht van statistieken |
 
@@ -90,10 +90,12 @@ Een eerste ontwerp van het Chess Dashboard, gemaakt in Figma. Dit prototype vorm
 
 ## 🧩 Gamemode Tooltips
 
-Om gamemodes begrijpelijker te maken voor gebruikers, zijn tooltips toegevoegd met een korte uitleg per mode.
+Om gamemodes begrijpelijker te maken voor gebruikers, zijn tooltips toegevoegd met een korte uitleg per mode. En voor de statistieken per maand de data per maand voor win/draw/loss voor als dit moeilijk te lezen is voor de gebruiker en je op deze manier de exacte data kan achterhalen.
 
 ### Screenshot
-![](LINK_NAAR_TOOLTIP_SCREENSHOT)
+| <img width="500" alt="Screenshot 2025-11-25 221830" src="https://github.com/user-attachments/assets/aeecb591-2890-456b-8cc5-2a37618dd67f" /> | <img width="500" alt="Screenshot 2025-11-25 221845" src="https://github.com/user-attachments/assets/33d3fbd1-7430-4c44-a097-627f56171cb1" /> |
+|---|---|
+
 
 **Waarom dit belangrijk is:**  
 Tooltips ondersteunen vooral nieuwe spelers bij het interpreteren van de verschillende schaakmodi.
@@ -105,7 +107,8 @@ Tooltips ondersteunen vooral nieuwe spelers bij het interpreteren van de verschi
 In het klassement ontbraken spelers soms omdat ze niet in de top stonden. Daarom is een +99-rij toegevoegd die laat zien dat er meer spelers bestaan dan weergegeven.
 
 ### Screenshot
-![](LINK_NAAR_KLASSEMENT_SCREENSHOT)
+<img width="500" alt="Screenshot 2025-11-25 222250" src="https://github.com/user-attachments/assets/fd0f3e08-421e-4e1d-b296-8aa93f6256e5" />
+
 
 **Effect:**  
 De +99-rij maakt het klassement duidelijker en voorkomt verwarring bij gebruikers.
@@ -118,7 +121,8 @@ Voor bezoekers die geen eigen chess.com-account invullen, zijn drie voorbeeldgeb
 Hiermee krijgt iedereen direct een indruk van hoe het dashboard werkt.
 
 ### Screenshot
-![](LINK_NAAR_VOORBEELDGEBRUIKERS_SCREENSHOT)
+<img width="500" alt="Screenshot 2025-11-25 222352" src="https://github.com/user-attachments/assets/cf50e826-c385-41c1-bddd-7ecad93cee81" />
+
 
 **Voordeel:**  
 Verhoogt toegankelijkheid en laat meteen de mogelijkheden van het dashboard zien.
@@ -130,7 +134,8 @@ Verhoogt toegankelijkheid en laat meteen de mogelijkheden van het dashboard zien
 De vergelijkingstool maakt het mogelijk om twee spelers naast elkaar te analyseren.
 
 ### Screenshot
-![](LINK_NAAR_VERGELIJKINGSTOOL_SCREENSHOT)
+|<img width="500" alt="Screenshot 2025-11-25 222456" src="https://github.com/user-attachments/assets/78a88f04-be51-4f7b-b915-e9bebd4f725a" />|<img width="500" alt="Screenshot 2025-11-25 222530" src="https://github.com/user-attachments/assets/7f66d4a7-b929-4277-a258-e9ca7bdd0186" />|<img width="500" alt="Screenshot 2025-11-25 222544" src="https://github.com/user-attachments/assets/0e68bb28-d4ac-4e93-94ed-e6fa2ef14bf1" />|
+|---|---|---|
 
 **Wat dit biedt:**  
 Een overzichtelijke vergelijking van rating, winstpercentage, gamemode-prestaties en meer.
@@ -142,20 +147,11 @@ Een overzichtelijke vergelijking van rating, winstpercentage, gamemode-prestatie
 De maandstatistieken zijn gebouwd met D3 om interactieve en duidelijke visualisaties te maken van spelerprestaties door het jaar heen.
 
 ### Screenshot
-![](LINK_NAAR_D3_SCREENSHOT)
+<img width="500" alt="Screenshot 2025-11-25 222817" src="https://github.com/user-attachments/assets/c4bc860c-2f88-42eb-9e6a-5584c0d166e8" />
 
 **Waarom D3:**  
 D3 maakt het mogelijk om data dynamisch, visueel sterk en schaalbaar weer te geven.
 
 ---
-
-## 📁 Tip voor toevoegen van afbeeldingen in de Wiki
-
-Upload je afbeelding via  
-**Repo → Issues → Comment met afbeelding → Copy image link**  
-en plak de link in de bovenstaande placeholders.
-
----
-
 
 
