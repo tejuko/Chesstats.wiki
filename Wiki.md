@@ -230,4 +230,9 @@ De vergelijkingstool is een cruciale feature geworden omdat het:
 - Interactie en visuele feedback toevoegt aan het dashboard  
 - Het dashboard een echt nuttig hulpmiddel maakt voor zowel beginnende als ervaren spelers
 
+---
 
+# 🔗 Linkjes
+API link: https://www.chess.com/news/view/published-data-api
+ChatGPT: https://chatgpt.com/
+Vercel: https://chesstats-a4us.vercel.app/
