@@ -51,6 +51,154 @@ In deze week hebben we peer feedback gekregen en een code review gedaan.
 
 ---
 
+# 🔧 Technisch Onderzoek: Client-side vs Server-side API Data
+
+## ❓ Onderzoeksvraag
+- Na het afronden van mijn Chess Dashboard heb ik onderzocht welke aanpak het beste past bij dit project:  
+  - API-data ophalen aan de **client-side** of **server-side**  
+  - Data opslaan aan de **client-side** (Svelte stores) of **server-side** (cache/server)  
+- Doel: beoordelen of mijn gekozen implementatie (**client-side fetches + stores**) technisch optimaal is en welke alternatieven mogelijk zouden zijn geweest.
+
+---
+
+## ⚙️ Methode van onderzoek
+- **📚 Oriëntatie**
+  - Documentatie gelezen over:
+    - Client-side fetches in Svelte
+    - Server-side `load()` functies in SvelteKit
+    - API-endpoints en server caching
+  - Best practices bekeken voor performance, betrouwbaarheid en onderhoud
+- **🧪 Analyse van het project**
+  - Huidige aanpak:
+    - Client-side fetches in componenten
+    - Data opgeslagen in Svelte stores
+  - Geen backend, geen server-side caching of eigen endpoints
+- **⚡ Vergelijking van alternatieven**
+  - Client-side ophalen + client-side opslag
+  - Server-side ophalen + server-side opslag
+  - Server-side endpoint + server caching
+
+---
+
+## 🔍 Analyse van mogelijkheden
+
+### 🖥️ Client-side fetch + stores (huidige implementatie)
+- Dit is wat ik momenteel gebruik in het project
+- **Voordelen**
+  - Simpel en snel te implementeren
+  - Data direct beschikbaar in de frontend
+  - Svelte stores maken state-management overzichtelijk
+- **Nadelen**
+  - Elke gebruiker haalt zelf data op → meer requests naar Chess.com API
+  - Kans op rate-limiting bij veel bezoekers
+  - Geen centrale caching → data wordt telkens opnieuw opgehaald
+- **Conclusie**
+  - Voor het huidige project werkt dit prima omdat:
+    - De API openbaar is
+    - Data maximaal 1x per 12 uur vernieuwt
+    - Het aantal gebruikers beperkt is
+  - Bij toekomstige uitbreiding zou een andere aanpak efficiënter zijn omdat deze manier voor zwaardere statistieken minder efficiënt is
+
+---
+
+### ⚙️ Server-side ophalen + server-side opslag
+- **Voordelen**
+  - Data beschikbaar voordat de pagina rendert → snellere ervaring
+  - Mogelijkheid tot caching → minder belasting op de API
+  - Betrouwbaarder bij grotere datasets
+  - Betere foutafhandeling
+- **Nadelen**
+  - Extra code en onderhoud
+  - Hosting/uptime vereist
+  - Extra backend nodig → meer complexiteit
+- **Conclusie**
+  - Technisch efficiënter, maar overkill voor dit project
+
+---
+
+### 🛠️ Eigen API-endpoint + server caching
+- **Voordelen**
+  - Server als tussenlaag → client doet minder fetches
+  - Data kan centraal worden opgeslagen en verwerkt
+  - Perfect voor veelgebruikte of grote datasets
+- **Nadelen**
+  - Extra code en onderhoud
+  - Server moet beschikbaar zijn (hosting/uptime)
+- **Conclusie**
+  - Niet nodig voor dit project, maar handig voor toekomstige uitbreiding
+
+---
+
+## 📊 Resultaten vergelijking
+
+| Methode                       | Snelheid        | Betrouwbaarheid | Moeilijkheid | Past bij project |
+|--------------------------------|----------------|----------------|--------------|-----------------|
+| 🖥️ Client-side fetch + stores   | ⭐ Goed         | ⭐ Voldoende    | ⭐ Laag       | ✔ Ja            |
+| ⚙️ Server-side load + cache     | ⭐⭐ Zeer goed   | ⭐⭐ Zeer goed  | ⭐⭐ Gemiddeld | ❌ Overkill     |
+| 🛠️ API-endpoint + caching       | ⭐⭐ Zeer goed   | ⭐⭐ Zeer goed  | ⭐⭐⭐ Hoog    | ❌ Niet nodig   |
+
+---
+
+## 🧠 Conclusie
+- Ik laat met het technisch onderzoek zien dat mijn gekozen aanpak (**client-side fetches + stores**) **goed past bij dit project**:
+  - De API is openbaar en rate-limits vormen geen probleem
+  - Data hoeft niet vaak vernieuwd te worden
+  - Svelte stores maken state-management overzichtelijk
+- Voor toekomstige uitbreidingen of bij meer gebruikers zou **server-side ophalen of caching** een betere keuze zijn
+- Voor grote datasets of veelgebruikte statistieken kan een eigen endpoint nuttig zijn
+
+---
+
+# 💡 Begrippenlijst: Client-side vs Server-side
+
+## 🖥️ Client-side
+- De “client” is de browser van de gebruiker.
+- **Client-side code** draait direct in de browser.
+- Voorbeelden:
+  - Data ophalen via `fetch` in een component
+  - Interactieve elementen in Svelte zoals sliders, buttons, grafieken
+- **Voordelen:**
+  - Snelle feedback voor gebruiker
+  - Direct zichtbaar wat er gebeurt
+- **Nadelen:**
+  - Elke gebruiker haalt zelf data op → meer requests
+  - Beperkte cachingmogelijkheden
+  - API-sleutels kunnen niet veilig bewaard worden
+
+## ⚙️ Server-side
+- De “server” is de computer die de website of applicatie host.
+- **Server-side code** draait op de server voordat de pagina naar de browser gaat.
+- Voorbeelden:
+  - Data ophalen via `load()` in SvelteKit
+  - Eigen API-endpoints die data verwerken en terugsturen
+- **Voordelen:**
+  - Sneller voor gebruiker omdat data klaar is bij pagina-load
+  - API-sleutels veilig, centrale caching mogelijk
+- **Nadelen:**
+  - Extra complexiteit
+  - Vereist hosting/uptime
+
+## 🔄 API data ophalen
+- Het proces waarbij de applicatie data opvraagt bij een externe service, zoals de Chess.com API.
+- Kan zowel **client-side** als **server-side** gebeuren.
+
+## 📦 Data opslaan (stores)
+- **Stores** zijn een manier om data op te slaan en te delen tussen componenten in Svelte.
+- Client-side stores slaan tijdelijk data op in de browser.
+- Server-side opslag kan gebruikt worden voor caching of grote datasets.
+
+
+---
+
+## 📚 Bronnen
+- SvelteKit – [Data Loading](https://kit.svelte.dev/docs/load)  
+- SvelteKit – [Endpoints](https://kit.svelte.dev/docs/routing#endpoints)  
+- MDN Web Docs – [Client vs Server](https://developer.mozilla.org/en-US/docs/Learn/Server-side)  
+- Chess.com API – [Published-Data API](https://www.chess.com/news/view/published-data-api)  
+- Artikelen over API caching & performance (Smashing Magazine, web.dev)
+
+---
+
 # 🔍 Onderzoek Chess Dashboard
 
 ## ❓ Onderzoeksvraag
